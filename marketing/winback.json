@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:41:55.954188+00:00",
+  "generated_at": "2026-11-30T10:49:56.083411+00:00",
   "segments": {
     "At Risk": {
       "rows": 200,
@@ -88,7 +88,7 @@
           "recency_days": 273,
           "order_count": 9,
           "total_spend_thb": 380449.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -539,7 +539,7 @@
           "recency_days": 273,
           "order_count": 11,
           "total_spend_thb": 142353.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -1320,7 +1320,7 @@
           "recency_days": 273,
           "order_count": 9,
           "total_spend_thb": 76981.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -1342,7 +1342,7 @@
           "recency_days": 273,
           "order_count": 10,
           "total_spend_thb": 76363.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -1640,7 +1640,7 @@
           "order_count": 3,
           "total_spend_thb": 65621.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -1738,7 +1738,7 @@
           "recency_days": 273,
           "order_count": 11,
           "total_spend_thb": 60822.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -1783,7 +1783,7 @@
           "order_count": 3,
           "total_spend_thb": 60005.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -1848,7 +1848,7 @@
           "recency_days": 273,
           "order_count": 4,
           "total_spend_thb": 56689.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -1859,7 +1859,7 @@
           "recency_days": 273,
           "order_count": 10,
           "total_spend_thb": 56650.0,
-          "r_score": 5,
+          "r_score": 4,
           "f_score": 5,
           "m_score": 5
         },
@@ -2156,7 +2156,7 @@
           "recency_days": 273,
           "order_count": 4,
           "total_spend_thb": 48228.0,
-          "r_score": 4,
+          "r_score": 5,
           "f_score": 5,
           "m_score": 5
         },
@@ -2261,7 +2261,7 @@
           "order_count": 1,
           "total_spend_thb": 510625.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -2646,7 +2646,7 @@
           "order_count": 1,
           "total_spend_thb": 71004.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -2778,7 +2778,7 @@
           "order_count": 1,
           "total_spend_thb": 55200.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -2987,7 +2987,7 @@
           "order_count": 1,
           "total_spend_thb": 41022.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3020,7 +3020,7 @@
           "order_count": 1,
           "total_spend_thb": 40000.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -3218,7 +3218,7 @@
           "order_count": 1,
           "total_spend_thb": 30000.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3229,7 +3229,7 @@
           "order_count": 1,
           "total_spend_thb": 30000.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3372,7 +3372,7 @@
           "order_count": 1,
           "total_spend_thb": 26667.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3383,7 +3383,7 @@
           "order_count": 1,
           "total_spend_thb": 26398.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3537,7 +3537,7 @@
           "order_count": 1,
           "total_spend_thb": 23868.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -3570,7 +3570,7 @@
           "order_count": 1,
           "total_spend_thb": 23594.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -3581,7 +3581,7 @@
           "order_count": 1,
           "total_spend_thb": 23590.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3647,7 +3647,7 @@
           "order_count": 1,
           "total_spend_thb": 21654.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3658,7 +3658,7 @@
           "order_count": 1,
           "total_spend_thb": 20990.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -3669,7 +3669,7 @@
           "order_count": 1,
           "total_spend_thb": 20990.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -3724,7 +3724,7 @@
           "order_count": 1,
           "total_spend_thb": 20127.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -3845,7 +3845,7 @@
           "order_count": 1,
           "total_spend_thb": 18266.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -3856,7 +3856,7 @@
           "order_count": 1,
           "total_spend_thb": 18208.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -3867,7 +3867,7 @@
           "order_count": 1,
           "total_spend_thb": 17985.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -3878,7 +3878,7 @@
           "order_count": 1,
           "total_spend_thb": 17940.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -3889,7 +3889,7 @@
           "order_count": 1,
           "total_spend_thb": 17868.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -3900,7 +3900,7 @@
           "order_count": 1,
           "total_spend_thb": 17760.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -3944,7 +3944,7 @@
           "order_count": 1,
           "total_spend_thb": 16996.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -3955,7 +3955,7 @@
           "order_count": 1,
           "total_spend_thb": 16992.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -3966,7 +3966,7 @@
           "order_count": 1,
           "total_spend_thb": 16939.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4032,7 +4032,7 @@
           "order_count": 1,
           "total_spend_thb": 16134.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4076,7 +4076,7 @@
           "order_count": 1,
           "total_spend_thb": 15600.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4113,6 +4113,17 @@
           "m_score": 4
         },
         {
+          "email": "tasswongpati@gmail.com",
+          "rfm_segment": "Hibernating",
+          "last_order_month": "2025-11-01T00:00:00",
+          "recency_days": 365,
+          "order_count": 1,
+          "total_spend_thb": 15000.0,
+          "r_score": 4,
+          "f_score": 1,
+          "m_score": 4
+        },
+        {
           "email": "contact@akirasoga.net",
           "rfm_segment": "Hibernating",
           "last_order_month": "2025-11-01T00:00:00",
@@ -4120,7 +4131,7 @@
           "order_count": 1,
           "total_spend_thb": 15000.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4131,18 +4142,7 @@
           "order_count": 1,
           "total_spend_thb": 15000.0,
           "r_score": 4,
-          "f_score": 3,
-          "m_score": 4
-        },
-        {
-          "email": "tasswongpati@gmail.com",
-          "rfm_segment": "Hibernating",
-          "last_order_month": "2025-11-01T00:00:00",
-          "recency_days": 365,
-          "order_count": 1,
-          "total_spend_thb": 15000.0,
-          "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4153,7 +4153,7 @@
           "order_count": 1,
           "total_spend_thb": 14980.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4175,7 +4175,7 @@
           "order_count": 1,
           "total_spend_thb": 14917.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4219,7 +4219,7 @@
           "order_count": 1,
           "total_spend_thb": 14548.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4230,7 +4230,7 @@
           "order_count": 1,
           "total_spend_thb": 14430.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4241,7 +4241,7 @@
           "order_count": 1,
           "total_spend_thb": 14376.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4296,7 +4296,7 @@
           "order_count": 1,
           "total_spend_thb": 14271.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4351,7 +4351,7 @@
           "order_count": 1,
           "total_spend_thb": 13899.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 4
         },
         {
@@ -4384,7 +4384,7 @@
           "order_count": 1,
           "total_spend_thb": 13468.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -4465,7 +4465,7 @@
           "recency_days": 791,
           "order_count": 14,
           "total_spend_thb": 1000781.0,
-          "r_score": 3,
+          "r_score": 2,
           "f_score": 5,
           "m_score": 5
         },
@@ -4510,7 +4510,7 @@
           "order_count": 1,
           "total_spend_thb": 629100.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -5049,7 +5049,7 @@
           "order_count": 1,
           "total_spend_thb": 185099.0,
           "r_score": 4,
-          "f_score": 3,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -5092,7 +5092,7 @@
           "recency_days": 791,
           "order_count": 23,
           "total_spend_thb": 176272.0,
-          "r_score": 3,
+          "r_score": 2,
           "f_score": 5,
           "m_score": 5
         },
@@ -5104,7 +5104,7 @@
           "order_count": 1,
           "total_spend_thb": 174885.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -5126,7 +5126,7 @@
           "order_count": 1,
           "total_spend_thb": 166247.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5236,7 +5236,7 @@
           "order_count": 1,
           "total_spend_thb": 156540.0,
           "r_score": 2,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5335,7 +5335,7 @@
           "order_count": 1,
           "total_spend_thb": 147108.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5368,7 +5368,7 @@
           "order_count": 1,
           "total_spend_thb": 145000.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5477,7 +5477,7 @@
           "recency_days": 791,
           "order_count": 9,
           "total_spend_thb": 128822.0,
-          "r_score": 3,
+          "r_score": 2,
           "f_score": 5,
           "m_score": 5
         },
@@ -5500,7 +5500,7 @@
           "order_count": 1,
           "total_spend_thb": 126420.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -5665,7 +5665,7 @@
           "order_count": 1,
           "total_spend_thb": 114000.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5698,7 +5698,7 @@
           "order_count": 1,
           "total_spend_thb": 112236.0,
           "r_score": 2,
-          "f_score": 2,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5730,7 +5730,7 @@
           "recency_days": 791,
           "order_count": 2,
           "total_spend_thb": 111034.0,
-          "r_score": 3,
+          "r_score": 2,
           "f_score": 4,
           "m_score": 5
         },
@@ -5753,7 +5753,7 @@
           "order_count": 1,
           "total_spend_thb": 109000.0,
           "r_score": 2,
-          "f_score": 2,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5819,7 +5819,7 @@
           "order_count": 1,
           "total_spend_thb": 107388.0,
           "r_score": 3,
-          "f_score": 2,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -5863,7 +5863,7 @@
           "order_count": 1,
           "total_spend_thb": 104634.0,
           "r_score": 2,
-          "f_score": 2,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -5918,7 +5918,7 @@
           "order_count": 3,
           "total_spend_thb": 102625.0,
           "r_score": 1,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -5951,7 +5951,7 @@
           "order_count": 1,
           "total_spend_thb": 101076.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -6039,7 +6039,7 @@
           "order_count": 1,
           "total_spend_thb": 96901.0,
           "r_score": 2,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -6050,7 +6050,7 @@
           "order_count": 1,
           "total_spend_thb": 96060.0,
           "r_score": 2,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -6171,7 +6171,7 @@
           "order_count": 1,
           "total_spend_thb": 89398.0,
           "r_score": 2,
-          "f_score": 2,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -6303,7 +6303,7 @@
           "order_count": 1,
           "total_spend_thb": 84496.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -6314,7 +6314,7 @@
           "order_count": 3,
           "total_spend_thb": 84425.0,
           "r_score": 1,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -6336,7 +6336,7 @@
           "order_count": 1,
           "total_spend_thb": 83510.0,
           "r_score": 3,
-          "f_score": 2,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -6413,7 +6413,7 @@
           "order_count": 1,
           "total_spend_thb": 81048.0,
           "r_score": 1,
-          "f_score": 1,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -6468,7 +6468,7 @@
           "order_count": 1,
           "total_spend_thb": 78840.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -6501,7 +6501,7 @@
           "order_count": 1,
           "total_spend_thb": 78192.0,
           "r_score": 3,
-          "f_score": 2,
+          "f_score": 1,
           "m_score": 5
         },
         {
@@ -6534,7 +6534,7 @@
           "order_count": 3,
           "total_spend_thb": 77754.0,
           "r_score": 3,
-          "f_score": 4,
+          "f_score": 5,
           "m_score": 5
         },
         {
@@ -6611,7 +6611,7 @@
           "order_count": 1,
           "total_spend_thb": 76152.0,
           "r_score": 3,
-          "f_score": 2,
+          "f_score": 1,
           "m_score": 5
         }
       ]
@@ -8200,7 +8200,7 @@
           "order_count": 3,
           "total_spend_thb": 116109.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -8244,7 +8244,7 @@
           "order_count": 3,
           "total_spend_thb": 112144.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -8343,7 +8343,7 @@
           "order_count": 3,
           "total_spend_thb": 103360.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -8420,7 +8420,7 @@
           "order_count": 3,
           "total_spend_thb": 94338.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -9107,7 +9107,7 @@
           "order_count": 3,
           "total_spend_thb": 14296.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9118,7 +9118,7 @@
           "order_count": 3,
           "total_spend_thb": 14283.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9129,7 +9129,7 @@
           "order_count": 3,
           "total_spend_thb": 14219.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9173,7 +9173,7 @@
           "order_count": 3,
           "total_spend_thb": 13825.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9184,7 +9184,7 @@
           "order_count": 3,
           "total_spend_thb": 13798.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9217,7 +9217,7 @@
           "order_count": 3,
           "total_spend_thb": 13637.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9261,7 +9261,7 @@
           "order_count": 3,
           "total_spend_thb": 13000.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9272,7 +9272,7 @@
           "order_count": 3,
           "total_spend_thb": 12424.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9283,7 +9283,7 @@
           "order_count": 3,
           "total_spend_thb": 12383.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9338,7 +9338,7 @@
           "order_count": 3,
           "total_spend_thb": 12204.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9349,7 +9349,7 @@
           "order_count": 3,
           "total_spend_thb": 12013.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9360,7 +9360,7 @@
           "order_count": 3,
           "total_spend_thb": 11936.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9393,7 +9393,7 @@
           "order_count": 3,
           "total_spend_thb": 11869.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9492,7 +9492,7 @@
           "order_count": 3,
           "total_spend_thb": 11268.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9525,7 +9525,7 @@
           "order_count": 3,
           "total_spend_thb": 11084.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9547,7 +9547,7 @@
           "order_count": 3,
           "total_spend_thb": 10980.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9569,7 +9569,7 @@
           "order_count": 3,
           "total_spend_thb": 10956.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9613,7 +9613,7 @@
           "order_count": 3,
           "total_spend_thb": 10557.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9624,7 +9624,7 @@
           "order_count": 3,
           "total_spend_thb": 10519.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9646,7 +9646,7 @@
           "order_count": 3,
           "total_spend_thb": 10384.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9657,7 +9657,7 @@
           "order_count": 3,
           "total_spend_thb": 10298.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9668,7 +9668,7 @@
           "order_count": 3,
           "total_spend_thb": 10224.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9679,7 +9679,7 @@
           "order_count": 3,
           "total_spend_thb": 10158.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9701,7 +9701,7 @@
           "order_count": 3,
           "total_spend_thb": 10068.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9712,7 +9712,7 @@
           "order_count": 3,
           "total_spend_thb": 10050.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9745,7 +9745,7 @@
           "order_count": 3,
           "total_spend_thb": 9829.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9855,7 +9855,7 @@
           "order_count": 3,
           "total_spend_thb": 9453.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9899,7 +9899,7 @@
           "order_count": 3,
           "total_spend_thb": 9182.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -9910,7 +9910,7 @@
           "order_count": 3,
           "total_spend_thb": 9048.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -10020,7 +10020,7 @@
           "order_count": 3,
           "total_spend_thb": 8268.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -10031,7 +10031,7 @@
           "order_count": 3,
           "total_spend_thb": 8195.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -10075,7 +10075,7 @@
           "order_count": 3,
           "total_spend_thb": 8008.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -10097,7 +10097,7 @@
           "order_count": 3,
           "total_spend_thb": 7894.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10185,7 +10185,7 @@
           "order_count": 3,
           "total_spend_thb": 6852.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10196,7 +10196,7 @@
           "order_count": 3,
           "total_spend_thb": 6773.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10328,7 +10328,7 @@
           "order_count": 3,
           "total_spend_thb": 5991.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10372,7 +10372,7 @@
           "order_count": 3,
           "total_spend_thb": 5483.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10405,7 +10405,7 @@
           "order_count": 3,
           "total_spend_thb": 5331.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10416,7 +10416,7 @@
           "order_count": 3,
           "total_spend_thb": 5236.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10460,7 +10460,7 @@
           "order_count": 3,
           "total_spend_thb": 4880.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 3
         },
         {
@@ -10680,7 +10680,7 @@
           "order_count": 3,
           "total_spend_thb": 1990.0,
           "r_score": 5,
-          "f_score": 5,
+          "f_score": 4,
           "m_score": 1
         },
         {
@@ -10707,7 +10707,7 @@
           "order_count": 1,
           "total_spend_thb": 116280.0,
           "r_score": 5,
-          "f_score": 4,
+          "f_score": 3,
           "m_score": 5
         },
         {
@@ -10718,7 +10718,7 @@
           "order_count": 1,
           "total_spend_thb": 107576.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10729,7 +10729,7 @@
           "order_count": 1,
           "total_spend_thb": 104970.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10740,7 +10740,7 @@
           "order_count": 1,
           "total_spend_thb": 85377.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 4,
           "m_score": 5
         },
         {
@@ -10751,7 +10751,7 @@
           "order_count": 1,
           "total_spend_thb": 80480.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10762,7 +10762,7 @@
           "order_count": 1,
           "total_spend_thb": 76317.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10795,7 +10795,7 @@
           "order_count": 1,
           "total_spend_thb": 60345.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10839,7 +10839,7 @@
           "order_count": 1,
           "total_spend_thb": 50095.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10883,7 +10883,7 @@
           "order_count": 1,
           "total_spend_thb": 40230.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10894,7 +10894,7 @@
           "order_count": 1,
           "total_spend_thb": 39288.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10905,7 +10905,7 @@
           "order_count": 1,
           "total_spend_thb": 35604.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10927,7 +10927,7 @@
           "order_count": 1,
           "total_spend_thb": 30833.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10949,7 +10949,7 @@
           "order_count": 1,
           "total_spend_thb": 29825.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -10960,7 +10960,7 @@
           "order_count": 1,
           "total_spend_thb": 29640.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -11015,7 +11015,7 @@
           "order_count": 1,
           "total_spend_thb": 25668.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -11037,7 +11037,7 @@
           "order_count": 1,
           "total_spend_thb": 23192.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -11070,7 +11070,7 @@
           "order_count": 1,
           "total_spend_thb": 22230.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 5
         },
         {
@@ -11085,21 +11085,21 @@
           "m_score": 5
         },
         {
-          "email": "bosputtipong@gmail.com",
-          "rfm_segment": "Promising",
-          "last_order_month": "2026-08-01T00:00:00",
-          "recency_days": 92,
-          "order_count": 1,
-          "total_spend_thb": 20500.0,
-          "r_score": 5,
-          "f_score": 3,
-          "m_score": 5
-        },
-        {
           "email": "panot4711@live.com",
           "rfm_segment": "Promising",
           "last_order_month": "2026-06-01T00:00:00",
           "recency_days": 153,
+          "order_count": 1,
+          "total_spend_thb": 20500.0,
+          "r_score": 5,
+          "f_score": 2,
+          "m_score": 5
+        },
+        {
+          "email": "bosputtipong@gmail.com",
+          "rfm_segment": "Promising",
+          "last_order_month": "2026-08-01T00:00:00",
+          "recency_days": 92,
           "order_count": 1,
           "total_spend_thb": 20500.0,
           "r_score": 5,
@@ -11114,7 +11114,7 @@
           "order_count": 1,
           "total_spend_thb": 19494.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11147,7 +11147,7 @@
           "order_count": 1,
           "total_spend_thb": 19340.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11169,7 +11169,7 @@
           "order_count": 1,
           "total_spend_thb": 17400.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11213,7 +11213,7 @@
           "order_count": 1,
           "total_spend_thb": 15807.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11323,7 +11323,7 @@
           "order_count": 1,
           "total_spend_thb": 14018.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11334,7 +11334,7 @@
           "order_count": 1,
           "total_spend_thb": 13385.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11345,7 +11345,7 @@
           "order_count": 1,
           "total_spend_thb": 13380.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11356,7 +11356,7 @@
           "order_count": 1,
           "total_spend_thb": 12899.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11378,7 +11378,7 @@
           "order_count": 1,
           "total_spend_thb": 12780.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11389,7 +11389,7 @@
           "order_count": 1,
           "total_spend_thb": 12740.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11400,7 +11400,7 @@
           "order_count": 1,
           "total_spend_thb": 12663.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11433,7 +11433,7 @@
           "order_count": 1,
           "total_spend_thb": 12180.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11466,7 +11466,7 @@
           "order_count": 1,
           "total_spend_thb": 11400.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11488,7 +11488,7 @@
           "order_count": 1,
           "total_spend_thb": 11090.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11554,7 +11554,7 @@
           "order_count": 1,
           "total_spend_thb": 10575.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 4,
           "m_score": 4
         },
         {
@@ -11587,7 +11587,7 @@
           "order_count": 1,
           "total_spend_thb": 10290.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11609,7 +11609,7 @@
           "order_count": 1,
           "total_spend_thb": 10194.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11620,7 +11620,7 @@
           "order_count": 1,
           "total_spend_thb": 9749.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11631,7 +11631,7 @@
           "order_count": 1,
           "total_spend_thb": 9660.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11697,7 +11697,7 @@
           "order_count": 1,
           "total_spend_thb": 9215.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11730,7 +11730,7 @@
           "order_count": 1,
           "total_spend_thb": 9131.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11807,7 +11807,7 @@
           "order_count": 1,
           "total_spend_thb": 8778.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11840,7 +11840,7 @@
           "order_count": 1,
           "total_spend_thb": 8400.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 4
         },
         {
@@ -11884,7 +11884,7 @@
           "order_count": 1,
           "total_spend_thb": 7875.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -11917,7 +11917,7 @@
           "order_count": 1,
           "total_spend_thb": 7700.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -11928,7 +11928,7 @@
           "order_count": 1,
           "total_spend_thb": 7620.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -11939,7 +11939,7 @@
           "order_count": 1,
           "total_spend_thb": 7558.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -11983,7 +11983,7 @@
           "order_count": 1,
           "total_spend_thb": 7188.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -11994,7 +11994,7 @@
           "order_count": 1,
           "total_spend_thb": 7000.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12027,7 +12027,7 @@
           "order_count": 1,
           "total_spend_thb": 6678.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12071,7 +12071,7 @@
           "order_count": 1,
           "total_spend_thb": 6576.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12082,7 +12082,7 @@
           "order_count": 1,
           "total_spend_thb": 6540.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12093,18 +12093,7 @@
           "order_count": 1,
           "total_spend_thb": 6500.0,
           "r_score": 5,
-          "f_score": 3,
-          "m_score": 3
-        },
-        {
-          "email": "nuntawut@hotmail.com",
-          "rfm_segment": "Promising",
-          "last_order_month": "2026-08-01T00:00:00",
-          "recency_days": 92,
-          "order_count": 1,
-          "total_spend_thb": 6500.0,
-          "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12112,6 +12101,17 @@
           "rfm_segment": "Promising",
           "last_order_month": "2026-06-01T00:00:00",
           "recency_days": 153,
+          "order_count": 1,
+          "total_spend_thb": 6500.0,
+          "r_score": 5,
+          "f_score": 2,
+          "m_score": 3
+        },
+        {
+          "email": "nuntawut@hotmail.com",
+          "rfm_segment": "Promising",
+          "last_order_month": "2026-08-01T00:00:00",
+          "recency_days": 92,
           "order_count": 1,
           "total_spend_thb": 6500.0,
           "r_score": 5,
@@ -12137,7 +12137,7 @@
           "order_count": 1,
           "total_spend_thb": 6458.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12159,7 +12159,7 @@
           "order_count": 1,
           "total_spend_thb": 6398.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12203,7 +12203,7 @@
           "order_count": 1,
           "total_spend_thb": 6228.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12225,7 +12225,7 @@
           "order_count": 1,
           "total_spend_thb": 6125.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12247,7 +12247,7 @@
           "order_count": 1,
           "total_spend_thb": 6088.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12258,7 +12258,7 @@
           "order_count": 1,
           "total_spend_thb": 6065.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12291,7 +12291,7 @@
           "order_count": 1,
           "total_spend_thb": 5928.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12412,7 +12412,7 @@
           "order_count": 1,
           "total_spend_thb": 5593.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12423,7 +12423,7 @@
           "order_count": 1,
           "total_spend_thb": 5585.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12445,7 +12445,7 @@
           "order_count": 1,
           "total_spend_thb": 5505.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12456,7 +12456,7 @@
           "order_count": 1,
           "total_spend_thb": 5500.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12467,7 +12467,7 @@
           "order_count": 1,
           "total_spend_thb": 5450.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12489,7 +12489,7 @@
           "order_count": 1,
           "total_spend_thb": 5388.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12500,7 +12500,7 @@
           "order_count": 1,
           "total_spend_thb": 5383.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12511,7 +12511,7 @@
           "order_count": 1,
           "total_spend_thb": 5377.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12522,7 +12522,7 @@
           "order_count": 1,
           "total_spend_thb": 5331.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12544,7 +12544,7 @@
           "order_count": 1,
           "total_spend_thb": 5239.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12566,7 +12566,7 @@
           "order_count": 1,
           "total_spend_thb": 5104.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12577,7 +12577,7 @@
           "order_count": 1,
           "total_spend_thb": 4999.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12599,7 +12599,7 @@
           "order_count": 1,
           "total_spend_thb": 4829.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12643,7 +12643,7 @@
           "order_count": 1,
           "total_spend_thb": 4778.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12665,7 +12665,7 @@
           "order_count": 1,
           "total_spend_thb": 4600.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12709,7 +12709,7 @@
           "order_count": 1,
           "total_spend_thb": 4494.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12720,7 +12720,7 @@
           "order_count": 1,
           "total_spend_thb": 4440.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12731,7 +12731,7 @@
           "order_count": 1,
           "total_spend_thb": 4398.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12742,7 +12742,7 @@
           "order_count": 1,
           "total_spend_thb": 4370.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12764,7 +12764,7 @@
           "order_count": 1,
           "total_spend_thb": 4288.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12786,7 +12786,7 @@
           "order_count": 1,
           "total_spend_thb": 4237.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12819,7 +12819,7 @@
           "order_count": 1,
           "total_spend_thb": 4180.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12830,7 +12830,7 @@
           "order_count": 1,
           "total_spend_thb": 4080.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12863,7 +12863,7 @@
           "order_count": 1,
           "total_spend_thb": 3996.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
@@ -12885,7 +12885,7 @@
           "order_count": 1,
           "total_spend_thb": 3975.0,
           "r_score": 5,
-          "f_score": 3,
+          "f_score": 2,
           "m_score": 3
         },
         {
