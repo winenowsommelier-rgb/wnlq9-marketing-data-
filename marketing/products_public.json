@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:07:56.847775+00:00",
+  "generated_at": "2026-12-31T08:35:42.766172+00:00",
   "rows": 12435,
   "data": [
     {
@@ -29076,7 +29076,7 @@
     },
     {
       "sku": "LWF0005HC",
-      "product_name": "The Macallan Sherry Oak",
+      "product_name": "The Macallan 30 Year Old Sherry Oak",
       "brand": "The Macallan",
       "category_name": "Whisky",
       "b2c_price_thb": 9250.0,
@@ -40420,7 +40420,7 @@
     },
     {
       "sku": "WRW0048AB",
-      "product_name": "Seghesio  Sonoma Old Vin Zinfandel",
+      "product_name": "Seghesio  Sonoma Old Vine Zinfandel",
       "brand": "Seghesio",
       "category_name": "Red Wine",
       "b2c_price_thb": 2700.0,
@@ -40844,7 +40844,7 @@
     },
     {
       "sku": "WRW0215AH",
-      "product_name": "Robert Mondavi   Private Selection Vint Pinot Noir",
+      "product_name": "Robert Mondavi   Private Selection Pinot Noir",
       "brand": "Robert Mondavi",
       "category_name": "Red Wine",
       "b2c_price_thb": 989.0,
@@ -41348,7 +41348,7 @@
     },
     {
       "sku": "WRW0405AA",
-      "product_name": "Palazzo Grimani by Allegrini  Amarone Della Valpolicella DOC",
+      "product_name": "Palazzo Grimani by Allegrini  Amarone Della Valpolicella DOCG",
       "brand": "Allegrini",
       "category_name": "Red Wine",
       "b2c_price_thb": 2370.0,
@@ -42004,7 +42004,7 @@
     },
     {
       "sku": "WRW0618AA",
-      "product_name": "Allegrini  Amarone della Valpolicella Classico DOC",
+      "product_name": "Allegrini  Amarone della Valpolicella Classico DOCG",
       "brand": "Allegrini",
       "category_name": "Red Wine",
       "b2c_price_thb": 4695.0,
@@ -42996,7 +42996,7 @@
     },
     {
       "sku": "WRW1126AB",
-      "product_name": "Tommasi  Amarone Della Valpolicella Classico DOC",
+      "product_name": "Tommasi  Amarone Della Valpolicella Classico DOCG",
       "brand": "Tommasi",
       "category_name": "Red Wine",
       "b2c_price_thb": 2700.0,
@@ -43748,7 +43748,7 @@
     },
     {
       "sku": "WRW1283AF",
-      "product_name": "Bolla  Amarone Della Valpolicella Classico DOC",
+      "product_name": "Bolla  Amarone Della Valpolicella Classico DOCG",
       "brand": "Bolla",
       "category_name": "Red Wine",
       "b2c_price_thb": 3580.0,
@@ -43756,7 +43756,7 @@
     },
     {
       "sku": "WRW1284AF",
-      "product_name": "Bolla  Amarone Riserva Della Valpolicella Classico DOC",
+      "product_name": "Bolla  Amarone Riserva Della Valpolicella Classico DOCG",
       "brand": "Bolla",
       "category_name": "Red Wine",
       "b2c_price_thb": 3619.0,
@@ -43780,7 +43780,7 @@
     },
     {
       "sku": "WRW1288AF",
-      "product_name": "Masi  Amarone \"Costasera\" Classico DOC",
+      "product_name": "Masi  Amarone \"Costasera\" Classico DOCG",
       "brand": "Masi",
       "category_name": "Red Wine",
       "b2c_price_thb": 3300.0,
@@ -43796,7 +43796,7 @@
     },
     {
       "sku": "WRW1290AF",
-      "product_name": "Masi  Amarone Riserva \"Costasera\" Classico DOC",
+      "product_name": "Masi  Amarone Riserva \"Costasera\" Classico DOCG",
       "brand": "Masi",
       "category_name": "Red Wine",
       "b2c_price_thb": 3700.0,
@@ -45108,7 +45108,7 @@
     },
     {
       "sku": "WRW1570BN",
-      "product_name": "Chateau Latour  A Pomerol 2018",
+      "product_name": "Chateau Latour A Pomerol 2018",
       "brand": "Chateau Latour a Pomerol",
       "category_name": "Red Wine",
       "b2c_price_thb": 5900.0,
@@ -45292,7 +45292,7 @@
     },
     {
       "sku": "WRW1621BS",
-      "product_name": "Bottega  Amarone della Valpolicella DOC",
+      "product_name": "Bottega  Amarone della Valpolicella DOCG",
       "brand": "Bottega",
       "category_name": "Red Wine",
       "b2c_price_thb": 2600.0,
@@ -45388,7 +45388,7 @@
     },
     {
       "sku": "WRW1632BS",
-      "product_name": "Nicolis  Ambrosan Amarone della Valpolicella Classico DOC",
+      "product_name": "Nicolis  Ambrosan Amarone della Valpolicella Classico DOCG",
       "brand": "Nicolis",
       "category_name": "Red Wine",
       "b2c_price_thb": 4400.0,
@@ -45716,7 +45716,7 @@
     },
     {
       "sku": "WRW1775AE",
-      "product_name": "Corte Rugolin  Amarone Valpolicella Classico \"Crosara de le Strie\" DOC",
+      "product_name": "Corte Rugolin  Amarone Valpolicella Classico \"Crosara de le Strie\" DOCG",
       "brand": "Corte Rugolin",
       "category_name": "Red Wine",
       "b2c_price_thb": 2640.0,
@@ -45908,7 +45908,7 @@
     },
     {
       "sku": "WRW1852AE",
-      "product_name": "Zenato  Amarone della Valpolicella Classico DOC",
+      "product_name": "Zenato  Amarone della Valpolicella Classico DOCG",
       "brand": "Zenato",
       "category_name": "Red Wine",
       "b2c_price_thb": 4080.0,
@@ -46300,7 +46300,7 @@
     },
     {
       "sku": "WRW2023AC",
-      "product_name": "Zeni  Amarone Della Valpolicella Classico Vigne Alte DOC",
+      "product_name": "Zeni  Amarone Della Valpolicella Classico Vigne Alte DOCG",
       "brand": "Zeni",
       "category_name": "Red Wine",
       "b2c_price_thb": 2699.0,
@@ -46348,7 +46348,7 @@
     },
     {
       "sku": "WRW2040AC",
-      "product_name": "Monte Faustino  Amarone della Valpolicella Classico Riserva DOC",
+      "product_name": "Monte Faustino  Amarone della Valpolicella Classico Riserva DOCG",
       "brand": "Monte Faustino",
       "category_name": "Red Wine",
       "b2c_price_thb": 4789.0,
@@ -46364,7 +46364,7 @@
     },
     {
       "sku": "WRW2042AC",
-      "product_name": "Monte Faustino  Amarone della Valpolicella Classico DOC",
+      "product_name": "Monte Faustino  Amarone della Valpolicella Classico DOCG",
       "brand": "Monte Faustino",
       "category_name": "Red Wine",
       "b2c_price_thb": 3149.0,
@@ -53364,7 +53364,7 @@
     },
     {
       "sku": "WRW4180AJ",
-      "product_name": "Manara  Postera Amarone della Valpolicella Classico DOC",
+      "product_name": "Manara  Postera Amarone della Valpolicella Classico DOCG",
       "brand": "Manara",
       "category_name": "Red Wine",
       "b2c_price_thb": 4100.0,
@@ -58076,7 +58076,7 @@
     },
     {
       "sku": "WRW5101AH",
-      "product_name": "Robert Mondavi  Private Selection Vint Rum Barrel-Aged Merlot",
+      "product_name": "Robert Mondavi  Private Selection Rum Barrel-Aged Merlot",
       "brand": "Robert Mondavi",
       "category_name": "Red Wine",
       "b2c_price_thb": 1199.0,
@@ -61548,7 +61548,7 @@
     },
     {
       "sku": "WRW5640AH",
-      "product_name": "Robert Mondavi  Private Selection Vint Red Blend",
+      "product_name": "Robert Mondavi  Private Selection Red Blend",
       "brand": "Robert Mondavi",
       "category_name": "Red Wine",
       "b2c_price_thb": 989.0,
@@ -62404,7 +62404,7 @@
     },
     {
       "sku": "WRW5758AB",
-      "product_name": "Cabriz  Cohleita Dao (Organic)",
+      "product_name": "Cabriz  Colheita Dao (Organic)",
       "brand": "Cabriz",
       "category_name": "Red Wine",
       "b2c_price_thb": 800.0,
@@ -72644,7 +72644,7 @@
     },
     {
       "sku": "WRW7353AB",
-      "product_name": "Cabriz Cohleita Dao",
+      "product_name": "Cabriz Colheita Dao",
       "brand": "Cabriz",
       "category_name": "Red Wine",
       "b2c_price_thb": 700.0,
@@ -72740,7 +72740,7 @@
     },
     {
       "sku": "WRW7369AB",
-      "product_name": "Udaca Cohleita Udaca Dao",
+      "product_name": "Udaca Colheita Udaca Dao",
       "brand": "Udaca",
       "category_name": "Red Wine",
       "b2c_price_thb": 700.0,
@@ -76500,7 +76500,7 @@
     },
     {
       "sku": "WRW7948BS",
-      "product_name": "Ferragu\u0300 Amarone della Valpolicella DOC",
+      "product_name": "Ferragu\u0300 Amarone della Valpolicella DOCG",
       "brand": "Ferragu\u0300",
       "category_name": "Red Wine",
       "b2c_price_thb": 6700.0,
@@ -85908,7 +85908,7 @@
     },
     {
       "sku": "WWW0291AA",
-      "product_name": "Alois Lageder  Muller Thurgao Alto Adige DOC",
+      "product_name": "Alois Lageder  M\u00fcller-Thurgau Alto Adige DOC",
       "brand": "Alois Lageder",
       "category_name": "White Wine",
       "b2c_price_thb": 955.0,
@@ -94372,7 +94372,7 @@
     },
     {
       "sku": "WWW5201AB",
-      "product_name": "Cabriz  Cohleita Dao Branco",
+      "product_name": "Cabriz  Colheita Dao Branco",
       "brand": "Cabriz",
       "category_name": "White Wine",
       "b2c_price_thb": 700.0,
@@ -96748,7 +96748,7 @@
     },
     {
       "sku": "WWW5907GU",
-      "product_name": "Ruppertsber Riesling Dry Pfalz",
+      "product_name": "Ruppertsberger Riesling Dry Pfalz",
       "brand": "Ruppertsber",
       "category_name": "White Wine",
       "b2c_price_thb": 859.0,
