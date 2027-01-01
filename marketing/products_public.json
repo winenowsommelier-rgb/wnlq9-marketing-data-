@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:52:05.057294+00:00",
+  "generated_at": "2027-01-01T09:05:48.729431+00:00",
   "rows": 12435,
   "data": [
     {
@@ -43756,7 +43756,7 @@
     },
     {
       "sku": "WRW1284AF",
-      "product_name": "Bolla  Amarone Riserva Della Valpolicella Classico DOCG",
+      "product_name": "Bolla  Amarone Riserva Della Valpolicella Classico \"Le Origini\" DOCG",
       "brand": "Bolla",
       "category_name": "Red Wine",
       "b2c_price_thb": 3619.0,
@@ -43780,7 +43780,7 @@
     },
     {
       "sku": "WRW1288AF",
-      "product_name": "Masi  Amarone \"Costasera\" Classico DOCG",
+      "product_name": "Masi  Amarone della Valpolicella \"Costasera\" Classico DOCG",
       "brand": "Masi",
       "category_name": "Red Wine",
       "b2c_price_thb": 3300.0,
@@ -43796,7 +43796,7 @@
     },
     {
       "sku": "WRW1290AF",
-      "product_name": "Masi  Amarone Riserva \"Costasera\" Classico DOCG",
+      "product_name": "Masi  Amarone della Valpolicella Riserva \"Costasera\" Classico DOCG",
       "brand": "Masi",
       "category_name": "Red Wine",
       "b2c_price_thb": 3700.0,
@@ -45388,7 +45388,7 @@
     },
     {
       "sku": "WRW1632BS",
-      "product_name": "Nicolis  Ambrosan Amarone della Valpolicella Classico DOCG",
+      "product_name": "Nicolis  Ambrosan Amarone della Valpolicella Classico Riserva DOCG",
       "brand": "Nicolis",
       "category_name": "Red Wine",
       "b2c_price_thb": 4400.0,
@@ -45716,7 +45716,7 @@
     },
     {
       "sku": "WRW1775AE",
-      "product_name": "Corte Rugolin  Amarone Valpolicella Classico \"Crosara de le Strie\" DOCG",
+      "product_name": "Corte Rugolin  Amarone della Valpolicella Classico \"Crosara de le Strie\" DOCG",
       "brand": "Corte Rugolin",
       "category_name": "Red Wine",
       "b2c_price_thb": 2640.0,
@@ -46348,7 +46348,7 @@
     },
     {
       "sku": "WRW2040AC",
-      "product_name": "Monte Faustino  Amarone della Valpolicella Classico Riserva DOCG",
+      "product_name": "Monte Faustino  Amarone della Valpolicella Classico Riserva \"Amarone del Maestro Fornaser\" DOCG",
       "brand": "Monte Faustino",
       "category_name": "Red Wine",
       "b2c_price_thb": 4789.0,
@@ -72644,7 +72644,7 @@
     },
     {
       "sku": "WRW7353AB",
-      "product_name": "Cabriz Colheita Dao",
+      "product_name": "Cabriz Colheita Selecionada Dao",
       "brand": "Cabriz",
       "category_name": "Red Wine",
       "b2c_price_thb": 700.0,
@@ -72740,7 +72740,7 @@
     },
     {
       "sku": "WRW7369AB",
-      "product_name": "Udaca Colheita Udaca Dao",
+      "product_name": "Udaca Colheita Dao",
       "brand": "Udaca",
       "category_name": "Red Wine",
       "b2c_price_thb": 700.0,
@@ -94372,7 +94372,7 @@
     },
     {
       "sku": "WWW5201AB",
-      "product_name": "Cabriz  Colheita Dao Branco",
+      "product_name": "Cabriz  Colheita Selecionada Dao Branco",
       "brand": "Cabriz",
       "category_name": "White Wine",
       "b2c_price_thb": 700.0,
